@@ -1,0 +1,23 @@
+{
+  "name": "buildcraft-website",
+  "version": "1.0.0",
+  "description": "Modern construction company website",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "keywords": [
+    "construction",
+    "website",
+    "react",
+    "nodejs"
+  ],
+  "author": "BuildCraft Team",
+  "license": "MIT"
+}
