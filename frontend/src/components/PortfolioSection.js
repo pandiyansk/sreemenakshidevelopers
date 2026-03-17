@@ -75,23 +75,23 @@ const PortfolioSection = () => {
   };
 
   return (
-    <section className="py-24 bg-white">
+    <section className="py-12 md:py-24 bg-white">
       <div className="container mx-auto px-4 max-w-7xl">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-10 md:mb-16"
         >
           <span className="text-primary-600 font-semibold tracking-wider uppercase text-sm mb-2 block">Our Portfolio</span>
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-gray-900">Completed Projects</h2>
-          <p className="text-gray-500 text-lg max-w-2xl mx-auto">
+          <h2 className="text-3xl md:text-5xl font-bold mb-4 text-gray-900">Completed Projects</h2>
+          <p className="text-gray-500 text-base md:text-lg max-w-2xl mx-auto">
             Explore our modern residential architecture and façade designs.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
           {projectsData.map((project, index) => (
             <motion.div
               key={project.id}
@@ -133,9 +133,9 @@ const PortfolioSection = () => {
               </div>
 
               {/* Content Container */}
-              <div className="p-8 flex-grow flex flex-col">
+              <div className="p-6 md:p-8 flex-grow flex flex-col">
                 <div className="mb-4">
-                  <h3 className="text-2xl font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors duration-300">
+                  <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors duration-300">
                     {project.title}
                   </h3>
                   <div className="flex items-center text-gray-500 text-sm mb-4">

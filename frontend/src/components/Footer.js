@@ -35,7 +35,7 @@ const Footer = () => {
 
   const socialLinks = [
     { icon: FaWhatsapp, href: 'https://wa.me/919965526278', label: 'WhatsApp' },
-    { icon: FaInstagram, href: 'https://instagram.com/srimeenakshidevelopers', label: 'Instagram' },
+    { icon: FaInstagram, href: 'https://www.instagram.com/sreemeenakshidevelopers?igsh=Y3llZGVhaWZ2YThp', label: 'Instagram' },
     { icon: FaEnvelope, href: 'mailto:Sreemeenakchi2001@gmail.com', label: 'Email' },
     { icon: FaFacebook, href: 'https://facebook.com/srimeenakshidevelopers', label: 'Facebook' }
   ];

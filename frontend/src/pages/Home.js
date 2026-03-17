@@ -453,7 +453,7 @@ const Home = () => {
               <FaWhatsapp className="w-6 h-6" />
             </a>
             <a 
-              href="https://instagram.com/srimeenakshidevelopers" 
+              href="https://www.instagram.com/sreemeenakshidevelopers?igsh=Y3llZGVhaWZ2YThp" 
               target="_blank" 
               rel="noopener noreferrer"
               className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white p-3 rounded-full shadow-lg transform hover:scale-110 transition-all duration-300"
@@ -484,14 +484,14 @@ const Home = () => {
         
         <div className="relative z-10 h-full flex items-center justify-center text-white px-4">
           <div className="text-center max-w-7xl mx-auto">
-            <h1 className="text-4xl md:text-6xl lg:text-8xl font-bold mb-6 whitespace-nowrap">
+            <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-8xl font-bold mb-4 sm:mb-6 whitespace-normal sm:whitespace-nowrap px-2">
               Sree Meenakshi Developers
             </h1>
           <motion.h2 
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="text-2xl md:text-4xl font-light mb-8 text-gray-200"
+            className="text-xl sm:text-2xl md:text-4xl font-light mb-6 sm:mb-8 text-gray-200"
           >
             Building Dreams, Creating Legacies Since 2001
           </motion.h2>
@@ -499,7 +499,7 @@ const Home = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="text-xl md:text-2xl mb-8"
+            className="text-lg sm:text-xl md:text-2xl mb-8 px-4"
           >
             Premier Construction Company in Bangalore | Trusted by 1000+ Happy Families
           </motion.p>
@@ -507,23 +507,23 @@ const Home = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="flex flex-col sm:flex-row gap-4 justify-center"
+            className="flex flex-col sm:flex-row gap-4 justify-center w-full max-w-2xl mx-auto px-4"
           >
             <Link 
               to="/projects"
-              className="bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+              className="w-full sm:w-auto bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
             >
               Explore Projects <FaArrowRight className="ml-2" />
             </Link>
             <Link 
               to="/contact"
-              className="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105"
+              className="w-full sm:w-auto border-2 border-white text-white hover:bg-white hover:text-gray-900 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
             >
               Get Quote
             </Link>
             <button
               onClick={handleCatalogueDownload}
-              className="bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+              className="w-full sm:w-auto bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
             >
               <FaDownload className="mr-2" /> Catalogue
             </button>
@@ -533,7 +533,7 @@ const Home = () => {
       </section>
 
       {/* Continuous Scrolling Section */}
-      <section className="py-16 bg-gradient-to-r from-blue-50 to-purple-50 overflow-hidden">
+      <section className="py-12 md:py-16 bg-gradient-to-r from-blue-50 to-purple-50 overflow-hidden">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
@@ -552,8 +552,8 @@ const Home = () => {
             <div className="flex animate-scroll">
               {/* First Set - Features */}
               {features.map((feature, index) => (
-                <div key={`first-${index}`} className="flex-shrink-0 w-80 mx-4">
-                  <div className="bg-white rounded-xl shadow-lg p-6 h-40 flex items-center space-x-4">
+                <div key={`first-${index}`} className="flex-shrink-0 w-64 sm:w-80 mx-2 sm:mx-4">
+                  <div className="bg-white rounded-xl shadow-lg p-4 sm:p-6 h-40 flex items-center space-x-3 sm:space-x-4">
                     <feature.icon className={`text-4xl ${feature.color} flex-shrink-0`} />
                     <div>
                       <h3 className="font-semibold text-lg mb-2">{feature.title}</h3>
@@ -565,8 +565,8 @@ const Home = () => {
               
               {/* Second Set - Services */}
               {services.map((service, index) => (
-                <div key={`second-${index}`} className="flex-shrink-0 w-80 mx-4">
-                  <div className="bg-white rounded-xl shadow-lg p-6 h-40 flex items-center space-x-4">
+                <div key={`second-${index}`} className="flex-shrink-0 w-64 sm:w-80 mx-2 sm:mx-4">
+                  <div className="bg-white rounded-xl shadow-lg p-4 sm:p-6 h-40 flex items-center space-x-3 sm:space-x-4">
                     <div className={`text-4xl bg-gradient-to-r ${service.color} p-3 rounded-lg flex-shrink-0`}>
                       <service.icon className="text-white" />
                     </div>
@@ -580,8 +580,8 @@ const Home = () => {
               
               {/* Duplicate First Set for seamless loop */}
               {features.map((feature, index) => (
-                <div key={`duplicate-first-${index}`} className="flex-shrink-0 w-80 mx-4">
-                  <div className="bg-white rounded-xl shadow-lg p-6 h-40 flex items-center space-x-4">
+                <div key={`duplicate-first-${index}`} className="flex-shrink-0 w-64 sm:w-80 mx-2 sm:mx-4">
+                  <div className="bg-white rounded-xl shadow-lg p-4 sm:p-6 h-40 flex items-center space-x-3 sm:space-x-4">
                     <feature.icon className={`text-4xl ${feature.color} flex-shrink-0`} />
                     <div>
                       <h3 className="font-semibold text-lg mb-2">{feature.title}</h3>
@@ -593,8 +593,8 @@ const Home = () => {
               
               {/* Duplicate Second Set for seamless loop */}
               {services.map((service, index) => (
-                <div key={`duplicate-second-${index}`} className="flex-shrink-0 w-80 mx-4">
-                  <div className="bg-white rounded-xl shadow-lg p-6 h-40 flex items-center space-x-4">
+                <div key={`duplicate-second-${index}`} className="flex-shrink-0 w-64 sm:w-80 mx-2 sm:mx-4">
+                  <div className="bg-white rounded-xl shadow-lg p-4 sm:p-6 h-40 flex items-center space-x-3 sm:space-x-4">
                     <div className={`text-4xl bg-gradient-to-r ${service.color} p-3 rounded-lg flex-shrink-0`}>
                       <service.icon className="text-white" />
                     </div>
@@ -611,7 +611,7 @@ const Home = () => {
       </section>
 
       {/* Features Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-12 md:py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
@@ -650,7 +650,7 @@ const Home = () => {
       </section>
 
       {/* About Section */}
-      <section className="py-20 bg-white">
+      <section className="py-12 md:py-20 bg-white">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -665,7 +665,7 @@ const Home = () => {
               <p className="text-gray-600 mb-8 text-lg leading-relaxed">
                 As reliable home builders, we serve you a space to live where you can cherish and repeat for years. Our turnkey construction contract services are proven to hold the highest level of constructive excellence in all key areas across the state.
               </p>
-              <div className="grid grid-cols-3 gap-6 mb-8">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
                 <div className="text-center">
                   <div className="text-3xl font-bold text-primary-600">20+</div>
                   <div className="text-gray-600">Years Experience</div>
@@ -681,7 +681,7 @@ const Home = () => {
               </div>
               <Link 
                 to="/about"
-                className="bg-primary-600 hover:bg-primary-700 text-white px-8 py-3 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center"
+                className="w-full sm:w-auto bg-primary-600 hover:bg-primary-700 text-white px-8 py-3 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
               >
                 Know More <FaArrowRight className="ml-2" />
               </Link>
@@ -702,7 +702,7 @@ const Home = () => {
       </section>
 
       {/* Services Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-12 md:py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
@@ -748,7 +748,7 @@ const Home = () => {
       <PortfolioSection />
 
       {/* Process Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-12 md:py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
@@ -783,7 +783,7 @@ const Home = () => {
       </section>
 
       {/* Testimonials Section */}
-      <section className="py-20 bg-white">
+      <section className="py-12 md:py-20 bg-white">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}

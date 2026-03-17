@@ -63,7 +63,7 @@ const About = () => {
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-5xl font-bold mb-6"
+            className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6"
           >
             About Sree Meenakshi Developers
           </motion.h1>
@@ -71,7 +71,7 @@ const About = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-xl"
+            className="text-lg sm:text-xl"
           >
             Building Dreams, Creating Reality Since 2001
           </motion.p>
@@ -79,7 +79,7 @@ const About = () => {
       </section>
 
       {/* Company Story */}
-      <section className="py-20 bg-white">
+      <section className="py-12 md:py-20 bg-white">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -97,7 +97,7 @@ const About = () => {
               <p className="text-gray-600 mb-8 text-lg leading-relaxed">
                 Today, Sree Meenakshi Developers stands as a symbol of excellence in the construction industry, with a team of experienced professionals dedicated to turning your dream projects into reality.
               </p>
-              <div className="grid grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                 <div className="flex items-center space-x-3">
                   <FaCheckCircle className="text-green-500" size={20} />
                   <span className="text-gray-700">20+ Years Experience</span>
@@ -132,7 +132,7 @@ const About = () => {
       </section>
 
       {/* Stats Section */}
-      <section className="py-20 bg-primary-600 text-white">
+      <section className="py-12 md:py-20 bg-primary-600 text-white">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
@@ -144,7 +144,7 @@ const About = () => {
             <p className="text-xl">Numbers that speak about our excellence</p>
           </motion.div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
             {companyStats.map((stat, index) => (
               <motion.div
                 key={index}
@@ -153,9 +153,9 @@ const About = () => {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="text-center"
               >
-                <stat.icon className="text-5xl mb-4 mx-auto" />
-                <div className="text-4xl font-bold mb-2">{stat.number}</div>
-                <div className="text-lg">{stat.label}</div>
+                <stat.icon className="text-4xl sm:text-5xl mb-3 sm:mb-4 mx-auto" />
+                <div className="text-3xl sm:text-4xl font-bold mb-1 sm:mb-2">{stat.number}</div>
+                <div className="text-sm sm:text-lg">{stat.label}</div>
               </motion.div>
             ))}
           </div>
@@ -163,7 +163,7 @@ const About = () => {
       </section>
 
       {/* Core Values */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-12 md:py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
@@ -196,7 +196,7 @@ const About = () => {
       </section>
 
       {/* Timeline */}
-      <section className="py-20 bg-white">
+      <section className="py-12 md:py-20 bg-white">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
@@ -211,24 +211,24 @@ const About = () => {
           </motion.div>
 
           <div className="relative">
-            <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-primary-200"></div>
+            <div className="absolute left-4 md:left-1/2 transform -translate-x-1/2 h-full w-1 bg-primary-200"></div>
             {milestones.map((milestone, index) => (
               <motion.div
                 key={index}
                 initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className={`flex items-center mb-12 ${index % 2 === 0 ? 'flex-row-reverse' : ''}`}
+                className={`flex items-center mb-8 md:mb-12 flex-col md:flex-row ${index % 2 === 0 ? 'md:flex-row-reverse' : ''}`}
               >
-                <div className="w-1/2"></div>
-                <div className="w-12 h-12 bg-primary-600 rounded-full flex items-center justify-center text-white font-bold z-10">
+                <div className="hidden md:block w-1/2"></div>
+                <div className="absolute left-0 md:relative md:left-auto w-10 md:w-12 h-10 md:h-12 bg-primary-600 rounded-full flex items-center justify-center text-white font-bold z-10 text-sm md:text-base ml-[-8px] md:ml-0">
                   {milestone.year.slice(-2)}
                 </div>
-                <div className="w-1/2 px-8">
+                <div className="w-full md:w-1/2 pl-12 md:px-8">
                   <div className="bg-gray-50 p-6 rounded-xl shadow-lg">
                     <div className="text-primary-600 font-bold mb-2">{milestone.year}</div>
-                    <h3 className="text-xl font-semibold mb-2">{milestone.title}</h3>
-                    <p className="text-gray-600">{milestone.description}</p>
+                    <h3 className="text-lg md:text-xl font-semibold mb-2">{milestone.title}</h3>
+                    <p className="text-sm md:text-base text-gray-600">{milestone.description}</p>
                   </div>
                 </div>
               </motion.div>
@@ -239,7 +239,7 @@ const About = () => {
 
 
       {/* CTA Section */}
-      <section className="py-20 bg-primary-600 text-white">
+      <section className="py-12 md:py-20 bg-primary-600 text-white">
         <div className="container mx-auto px-4 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -253,13 +253,13 @@ const About = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link 
                 to="/contact"
-                className="bg-white text-primary-600 hover:bg-gray-100 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+                className="w-full sm:w-auto bg-white text-primary-600 hover:bg-gray-100 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
               >
                 Get Started <FaArrowRight className="ml-2" />
               </Link>
               <Link 
                 to="/projects"
-                className="border-2 border-white text-white hover:bg-white hover:text-primary-600 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+                className="w-full sm:w-auto border-2 border-white text-white hover:bg-white hover:text-primary-600 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
               >
                 View Our Work
               </Link>

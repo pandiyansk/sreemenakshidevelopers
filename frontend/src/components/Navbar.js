@@ -71,7 +71,7 @@ const Navbar = () => {
             </motion.div>
 
             {/* Desktop Navigation */}
-            <div className="hidden md:flex items-center space-x-8">
+            <div className="hidden lg:flex items-center space-x-8">
               {navItems.map((item, index) => (
                 <motion.div
                   key={item.name}
@@ -124,7 +124,7 @@ const Navbar = () => {
             <motion.div
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
-              className="hidden md:block"
+              className="hidden lg:block"
             >
               <a
                 href="/contact"
@@ -136,7 +136,7 @@ const Navbar = () => {
 
             {/* Mobile Menu Button */}
             <button
-              className="md:hidden text-gray-700"
+              className="lg:hidden text-gray-700 p-2 -mr-2"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             >
               {isMobileMenuOpen ? <FaTimes size={24} /> : <FaBars size={24} />}
@@ -145,7 +145,7 @@ const Navbar = () => {
         </div>
 
         {/* Mobile Menu */}
-        <div className={`md:hidden mobile-menu ${isMobileMenuOpen ? 'active' : ''} fixed top-0 left-0 w-64 h-full bg-white shadow-2xl z-40`}>
+        <div className={`lg:hidden mobile-menu ${isMobileMenuOpen ? 'active' : ''} fixed top-0 left-0 w-72 h-full bg-white shadow-2xl z-40 overflow-y-auto`}>
           <div className="p-4">
             <div className="flex justify-between items-center mb-8">
               <div className="flex items-center space-x-3">
@@ -170,7 +170,7 @@ const Navbar = () => {
                     <div>
                       <button
                         onClick={() => setIsServicesOpen(!isServicesOpen)}
-                        className="flex items-center justify-between w-full text-gray-700 hover:text-primary-600 font-medium transition py-2"
+                        className="flex items-center justify-between w-full text-gray-700 hover:text-primary-600 font-medium transition py-3"
                       >
                         <span>{item.name}</span>
                         <FaChevronDown className="text-xs" />
@@ -181,7 +181,7 @@ const Navbar = () => {
                             <a
                               key={dropdownItem.name}
                               href={dropdownItem.href}
-                              className="block py-2 text-gray-600 hover:text-primary-600 transition"
+                              className="block py-3 text-gray-600 hover:text-primary-600 transition"
                               onClick={() => setIsMobileMenuOpen(false)}
                             >
                               {dropdownItem.name}
@@ -193,7 +193,7 @@ const Navbar = () => {
                   ) : (
                     <a
                       href={item.href}
-                      className="block text-gray-700 hover:text-primary-600 font-medium transition py-2"
+                      className="block text-gray-700 hover:text-primary-600 font-medium transition py-3"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       {item.name}
@@ -218,7 +218,7 @@ const Navbar = () => {
       {/* Mobile Menu Overlay */}
       {isMobileMenuOpen && (
         <div
-          className="md:hidden fixed inset-0 bg-black bg-opacity-50 z-30"
+          className="lg:hidden fixed inset-0 bg-black bg-opacity-50 z-30"
           onClick={() => setIsMobileMenuOpen(false)}
         />
       )}

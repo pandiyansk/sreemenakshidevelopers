@@ -74,7 +74,7 @@ const Contract = () => {
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-5xl font-bold mb-6"
+            className="text-4xl sm:text-5xl font-bold mb-4 sm:mb-6"
           >
             Construction Contract Services
           </motion.h1>
@@ -82,7 +82,7 @@ const Contract = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-xl"
+            className="text-lg sm:text-xl"
           >
             Professional construction services with transparent pricing and quality assurance
           </motion.p>
@@ -90,19 +90,19 @@ const Contract = () => {
       </section>
 
       {/* Overview Section */}
-      <section className="py-20 bg-white">
+      <section className="py-12 md:py-20 bg-white">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="text-4xl font-bold mb-6">Professional Construction Contracts</h2>
-              <p className="text-gray-600 mb-6 text-lg leading-relaxed">
+              <h2 className="text-3xl sm:text-4xl font-bold mb-4 sm:mb-6">Professional Construction Contracts</h2>
+              <p className="text-gray-600 mb-4 sm:mb-6 text-base sm:text-lg leading-relaxed">
                 Our construction contract services provide flexible solutions tailored to your specific needs. Whether you need labor-only contracts or complete construction solutions, we offer transparent pricing and professional execution.
               </p>
-              <p className="text-gray-600 mb-6 text-lg leading-relaxed">
+              <p className="text-gray-600 mb-6 text-base sm:text-lg leading-relaxed">
                 With years of experience in the construction industry, we understand the importance of reliable contracts, quality workmanship, and timely delivery. Our team of skilled professionals ensures that every project meets the highest standards of quality and safety.
               </p>
               <div className="grid grid-cols-2 gap-6 mb-8">
@@ -132,21 +132,21 @@ const Contract = () => {
       </section>
 
       {/* Services Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-12 md:py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-16"
+            className="text-center mb-10 md:mb-16"
           >
-            <h2 className="text-4xl font-bold mb-4">Our Contract Services</h2>
-            <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Our Contract Services</h2>
+            <p className="text-gray-600 text-base sm:text-lg max-w-2xl mx-auto">
               Comprehensive construction solutions to meet your specific requirements
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
             {services.map((service, index) => (
               <motion.div
                 key={index}
@@ -165,21 +165,21 @@ const Contract = () => {
       </section>
 
       {/* Contract Types Section */}
-      <section className="py-20 bg-white">
+      <section className="py-12 md:py-20 bg-white">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-16"
+            className="text-center mb-10 md:mb-16"
           >
-            <h2 className="text-4xl font-bold mb-4">Contract Types</h2>
-            <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Contract Types</h2>
+            <p className="text-gray-600 text-base sm:text-lg max-w-2xl mx-auto">
               Flexible contract options to suit your construction needs
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
             {contractTypes.map((contract, index) => (
               <motion.div
                 key={index}
@@ -205,15 +205,15 @@ const Contract = () => {
       </section>
 
       {/* Benefits Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-12 md:py-20 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="text-4xl font-bold mb-6">Why Choose Our Contract Services?</h2>
+              <h2 className="text-3xl sm:text-4xl font-bold mb-4 sm:mb-6">Why Choose Our Contract Services?</h2>
               <div className="space-y-4">
                 {benefits.map((benefit, index) => (
                   <motion.div
@@ -245,27 +245,27 @@ const Contract = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-primary-600 text-white">
+      <section className="py-16 md:py-20 bg-primary-600 text-white">
         <div className="container mx-auto px-4 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-4xl font-bold mb-4">Ready to Start Your Construction Project?</h2>
-            <p className="text-xl mb-8 max-w-2xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Start Your Construction Project?</h2>
+            <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
               Get a free consultation and quote for your construction needs
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link 
                 to="/contact"
-                className="bg-white text-primary-600 hover:bg-gray-100 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+                className="w-full sm:w-auto bg-white text-primary-600 hover:bg-gray-100 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
               >
                 Get Quote <FaDollarSign className="ml-2" />
               </Link>
               <Link 
                 to="/projects"
-                className="border-2 border-white text-white hover:bg-white hover:text-primary-600 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+                className="w-full sm:w-auto border-2 border-white text-white hover:bg-white hover:text-primary-600 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
               >
                 View Projects
               </Link>

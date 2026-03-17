@@ -126,7 +126,7 @@ const Contact = () => {
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-5xl font-bold mb-6"
+            className="text-4xl sm:text-5xl font-bold mb-4 sm:mb-6"
           >
             Get In Touch
           </motion.h1>
@@ -134,7 +134,7 @@ const Contact = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-xl"
+            className="text-lg sm:text-xl"
           >
             We'd love to hear about your construction project
           </motion.p>
@@ -142,9 +142,9 @@ const Contact = () => {
       </section>
 
       {/* Contact Info Cards */}
-      <section className="py-16 bg-white">
+      <section className="py-12 md:py-16 bg-white">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
             {contactInfo.map((info, index) => (
               <motion.div
                 key={index}
@@ -171,9 +171,9 @@ const Contact = () => {
       </section>
 
       {/* Contact Form & Map Section */}
-      <section className="py-16">
+      <section className="py-12 md:py-16">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
             {/* Contact Form */}
             <motion.div
               initial={{ opacity: 0, x: -50 }}
@@ -284,7 +284,7 @@ const Contact = () => {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="bg-primary-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-primary-700 transition transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed inline-flex items-center"
+                  className="w-full sm:w-auto bg-primary-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-primary-700 transition transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed inline-flex items-center justify-center"
                 >
                   {isSubmitting ? (
                     <>
@@ -323,9 +323,9 @@ const Contact = () => {
               </div>
 
               {/* Social Links */}
-              <div className="bg-gray-50 p-6 rounded-xl">
-                <h3 className="text-xl font-semibold mb-4">Follow Us</h3>
-                <div className="flex space-x-4">
+              <div className="bg-gray-50 p-6 rounded-xl mt-8 mb-8">
+                <h3 className="text-xl font-semibold mb-4 text-center sm:text-left">Follow Us</h3>
+                <div className="flex flex-wrap justify-center sm:justify-start gap-4">
                   {socialLinks.map((social, index) => (
                     <a
                       key={index}
@@ -344,13 +344,13 @@ const Contact = () => {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-16 bg-white">
+      <section className="py-12 md:py-16 bg-white">
         <div className="container mx-auto px-4">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-12"
+            className="text-center mb-10 md:mb-12"
           >
             <h2 className="text-3xl font-bold mb-4">Frequently Asked Questions</h2>
             <p className="text-gray-600">Common questions about our construction services</p>
@@ -376,27 +376,27 @@ const Contact = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-primary-600 text-white">
+      <section className="py-16 md:py-20 bg-primary-600 text-white">
         <div className="container mx-auto px-4 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-4xl font-bold mb-4">Ready to Start Your Dream Project?</h2>
-            <p className="text-xl mb-8 max-w-2xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Start Your Dream Project?</h2>
+            <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
               Contact us today for a free consultation and let's bring your vision to life
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a 
                 href="tel:+919965526278"
-                className="bg-white text-primary-600 hover:bg-gray-100 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+                className="w-full sm:w-auto bg-white text-primary-600 hover:bg-gray-100 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
               >
                 <FaPhone className="mr-2" /> Call Now
               </a>
               <button
                 onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-                className="border-2 border-white text-white hover:bg-white hover:text-primary-600 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+                className="w-full sm:w-auto border-2 border-white text-white hover:bg-white hover:text-primary-600 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
               >
                 Send Message
               </button>
