@@ -154,12 +154,19 @@ const Home = () => {
         };
         // Download the brochure
         setTimeout(() => {
-          const link = document.createElement('a');
-          link.href = '/Brouchure A4 (1).pdf';
-          link.download = 'SreeMeenakshiDevelopers-Brochure.pdf';
-          document.body.appendChild(link);
-          link.click();
-          document.body.removeChild(link);
+          fetch('/catalogue.pdf')
+            .then(res => res.blob())
+            .then(blob => {
+              const url = window.URL.createObjectURL(blob);
+              const link = document.createElement('a');
+              link.href = url;
+              link.download = 'SreeMeenakshiDevelopers-Catalogue.pdf';
+              document.body.appendChild(link);
+              link.click();
+              document.body.removeChild(link);
+              window.URL.revokeObjectURL(url);
+            })
+            .catch(() => window.open('/catalogue.pdf', '_blank'));
         }, 1000);
         break;
       case 'call':
@@ -286,12 +293,21 @@ const Home = () => {
   };
 
   const handleCatalogueDownload = () => {
-    const link = document.createElement('a');
-    link.href = '/Brouchure A4 (1).pdf';
-    link.download = 'SreeMeenakshiDevelopers-Catalogue.pdf';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    fetch('/catalogue.pdf')
+      .then(response => response.blob())
+      .then(blob => {
+        const url = window.URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'SreeMeenakshiDevelopers-Catalogue.pdf';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        window.URL.revokeObjectURL(url);
+      })
+      .catch(() => {
+        window.open('/catalogue.pdf', '_blank');
+      });
   };
 
   useEffect(() => {
@@ -538,12 +554,14 @@ const Home = () => {
               >
                 Get Quote
               </Link>
-              <button
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
                 onClick={handleCatalogueDownload}
-                className="w-full sm:w-auto bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+                className="w-full sm:w-auto bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center cursor-pointer"
               >
                 <FaDownload className="mr-2" /> Catalogue
-              </button>
+              </motion.button>
             </motion.div>
           </div>
         </div>

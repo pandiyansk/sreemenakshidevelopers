@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaFacebook, FaInstagram, FaWhatsapp } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
   const footerSections = [
@@ -9,7 +10,7 @@ const Footer = () => {
       links: [
         { name: 'Home', href: '/' },
         { name: 'About Us', href: '/about' },
-        { name: 'Services', href: '/services' },
+        { name: 'Services', href: '/services/turnkey' },
         { name: 'Projects', href: '/projects' },
         { name: 'Contact', href: '/contact' }
       ]
@@ -92,12 +93,12 @@ const Footer = () => {
                 <ul className="space-y-2">
                   {section.links.map((link, linkIndex) => (
                     <li key={linkIndex}>
-                      <a
-                        href={link.href}
+                      <Link
+                        to={link.href}
                         className="text-gray-300 hover:text-white transition"
                       >
                         {link.name}
-                      </a>
+                      </Link>
                     </li>
                   ))}
                 </ul>
@@ -153,7 +154,7 @@ const Footer = () => {
       <div className="border-t border-gray-800">
         <div className="container mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between text-sm text-gray-400">
-            <p>&copy; 2024 BuildCraft. All rights reserved.</p>
+            <p>&copy; 2024 Sree Meenakshi Developers. All rights reserved.</p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <a href="#" className="hover:text-white transition">Privacy Policy</a>
               <a href="#" className="hover:text-white transition">Terms of Service</a>

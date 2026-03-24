@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { FaPhone, FaEnvelope, FaBars, FaTimes, FaChevronDown } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -49,9 +50,9 @@ const Navbar = () => {
             </a>
           </div>
           <div className="flex lg:hidden items-center">
-            <a href="/contact" className="bg-primary-600 text-white px-3 py-1 rounded-full text-[10px] uppercase font-bold hover:bg-primary-700 transition">
+            <Link to="/contact" className="bg-primary-600 text-white px-3 py-1 rounded-full text-[10px] uppercase font-bold hover:bg-primary-700 transition">
               Get Quote
-            </a>
+            </Link>
           </div>
         </div>
       </div>
@@ -104,23 +105,23 @@ const Navbar = () => {
                         onMouseLeave={() => setIsServicesOpen(false)}
                       >
                         {item.dropdown.map((dropdownItem) => (
-                          <a
+                          <Link
                             key={dropdownItem.name}
-                            href={dropdownItem.href}
+                            to={dropdownItem.href}
                             className="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-600 transition first:rounded-t-lg last:rounded-b-lg"
                           >
                             {dropdownItem.name}
-                          </a>
+                          </Link>
                         ))}
                       </div>
                     </div>
                   ) : (
-                    <a
-                      href={item.href}
+                    <Link
+                      to={item.href}
                       className="text-gray-700 hover:text-primary-600 font-medium transition"
                     >
                       {item.name}
-                    </a>
+                    </Link>
                   )}
                 </motion.div>
               ))}
@@ -132,12 +133,12 @@ const Navbar = () => {
               animate={{ opacity: 1, x: 0 }}
               className="hidden lg:block"
             >
-              <a
-                href="/contact"
+              <Link
+                to="/contact"
                 className="bg-primary-600 text-white px-6 py-2 rounded-full hover:bg-primary-700 transition transform hover:scale-105"
               >
                 Get Quote
-              </a>
+              </Link>
             </motion.div>
 
             {/* Mobile Menu Button */}
@@ -184,37 +185,37 @@ const Navbar = () => {
                       {isServicesOpen && (
                         <div className="ml-4 mt-2 space-y-2">
                           {item.dropdown.map((dropdownItem) => (
-                            <a
+                            <Link
                               key={dropdownItem.name}
-                              href={dropdownItem.href}
+                              to={dropdownItem.href}
                               className="block py-3 text-gray-600 hover:text-primary-600 transition"
                               onClick={() => setIsMobileMenuOpen(false)}
                             >
                               {dropdownItem.name}
-                            </a>
+                            </Link>
                           ))}
                         </div>
                       )}
                     </div>
                   ) : (
-                    <a
-                      href={item.href}
+                    <Link
+                      to={item.href}
                       className="block text-gray-700 hover:text-primary-600 font-medium transition py-3"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       {item.name}
-                    </a>
+                    </Link>
                   )}
                 </div>
               ))}
               <div className="pt-4">
-                <a
-                  href="/contact"
+                <Link
+                  to="/contact"
                   className="block bg-primary-600 text-white px-6 py-3 rounded-full text-center hover:bg-primary-700 transition"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   Get Quote
-                </a>
+                </Link>
               </div>
             </nav>
           </div>
