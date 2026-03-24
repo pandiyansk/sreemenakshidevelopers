@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { FaDraftingCompass, FaCheckCircle, FaRulerCombined, FaBuilding, FaHome, FaLightbulb, FaPencilRuler, FaArrowRight, FaEye, FaCube } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
+import architecturalImg from '../../assets/images/architectural-skyscraper.jpg';
 
 const Architectural = () => {
   const services = [
@@ -55,7 +56,7 @@ const Architectural = () => {
       <section className="relative h-96 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+            src={architecturalImg}
             alt="Architectural Design"
             className="w-full h-full object-cover"
           />
@@ -115,7 +116,7 @@ const Architectural = () => {
               transition={{ duration: 0.6 }}
             >
               <img 
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+                src={architecturalImg}
                 alt="Architectural Design"
                 className="rounded-xl shadow-2xl w-full"
               />
@@ -223,7 +224,7 @@ const Architectural = () => {
               transition={{ duration: 0.6 }}
             >
               <img 
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+                src={architecturalImg}
                 alt="Design Features"
                 className="rounded-xl shadow-2xl w-full"
               />

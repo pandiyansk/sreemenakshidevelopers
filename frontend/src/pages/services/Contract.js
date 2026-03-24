@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { FaFileContract, FaCheckCircle, FaTools, FaCalendar, FaUsers, FaClipboardCheck, FaHardHat, FaArrowRight, FaDollarSign, FaShieldAlt } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
+import contractImg from '../../assets/images/contract-construction.png';
 
 const Contract = () => {
   const services = [
@@ -62,7 +63,7 @@ const Contract = () => {
       <section className="relative h-96 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+            src={contractImg}
             alt="Construction Contract"
             className="w-full h-full object-cover"
           />
@@ -122,7 +123,7 @@ const Contract = () => {
               transition={{ duration: 0.6 }}
             >
               <img 
-                src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+                src={contractImg}
                 alt="Construction Contract"
                 className="rounded-xl shadow-2xl w-full"
               />
@@ -235,7 +236,7 @@ const Contract = () => {
               transition={{ duration: 0.6 }}
             >
               <img 
-                src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+                src={contractImg}
                 alt="Contract Benefits"
                 className="rounded-xl shadow-2xl w-full"
               />

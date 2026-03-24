@@ -87,7 +87,7 @@ const About = () => {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="text-4xl font-bold mb-6">Our Story</h2>
+              <h2 className="text-3xl sm:text-4xl font-bold mb-6">Our Story</h2>
               <p className="text-gray-600 mb-6 text-lg leading-relaxed">
                 Sree Meenakshi Developers was founded in 2001 with a simple mission: to provide quality construction services that exceed client expectations. What started as a small team of passionate builders has grown into one of Bangalore's most trusted construction companies.
               </p>
@@ -140,7 +140,7 @@ const About = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-12"
           >
-            <h2 className="text-4xl font-bold mb-4">Our Achievements</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Our Achievements</h2>
             <p className="text-xl">Numbers that speak about our excellence</p>
           </motion.div>
 
@@ -171,7 +171,7 @@ const About = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl font-bold mb-4">Our Core Values</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Our Core Values</h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
               The principles that guide our business and relationships with clients
             </p>
@@ -204,14 +204,14 @@ const About = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl font-bold mb-4">Our Journey</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Our Journey</h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
               Key milestones in our 20+ years of excellence
             </p>
           </motion.div>
 
           <div className="relative">
-            <div className="absolute left-4 md:left-1/2 transform -translate-x-1/2 h-full w-1 bg-primary-200"></div>
+            <div className="absolute left-4 md:left-1/2 md:transform md:-translate-x-1/2 h-full w-1 bg-primary-200"></div>
             {milestones.map((milestone, index) => (
               <motion.div
                 key={index}
@@ -221,7 +221,7 @@ const About = () => {
                 className={`flex items-center mb-8 md:mb-12 flex-col md:flex-row ${index % 2 === 0 ? 'md:flex-row-reverse' : ''}`}
               >
                 <div className="hidden md:block w-1/2"></div>
-                <div className="absolute left-0 md:relative md:left-auto w-10 md:w-12 h-10 md:h-12 bg-primary-600 rounded-full flex items-center justify-center text-white font-bold z-10 text-sm md:text-base ml-[-8px] md:ml-0">
+                <div className="absolute left-0 md:relative md:left-auto w-10 md:w-12 h-10 md:h-12 bg-primary-600 rounded-full flex items-center justify-center text-white font-bold z-10 text-sm md:text-base">
                   {milestone.year.slice(-2)}
                 </div>
                 <div className="w-full md:w-1/2 pl-12 md:px-8">
@@ -246,7 +246,7 @@ const About = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-4xl font-bold mb-4">Ready to Work With Us?</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Ready to Work With Us?</h2>
             <p className="text-xl mb-8 max-w-2xl mx-auto">
               Join hundreds of satisfied clients who have trusted us with their dream projects
             </p>

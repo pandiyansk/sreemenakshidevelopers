@@ -440,94 +440,111 @@ const Home = () => {
           <div className="absolute inset-0 bg-black bg-opacity-40"></div>
         </div>
         
-        {/* Social Media Buttons - Top Right */}
-        <div className="absolute top-8 right-8 z-20">
+        {/* Social Media Buttons - Right Side */}
+        <div className="absolute top-1/2 -translate-y-1/2 right-4 sm:right-8 z-20">
           <div className="flex flex-col space-y-3">
-            <a 
+            <motion.a 
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0.5 }}
               href="https://wa.me/919965526278" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="bg-green-500 hover:bg-green-600 text-white p-3 rounded-full shadow-lg transform hover:scale-110 transition-all duration-300"
+              className="bg-green-500 hover:bg-green-600 text-white p-2.5 sm:p-3 rounded-full shadow-lg transform hover:scale-110 transition-all duration-300"
               title="WhatsApp"
             >
-              <FaWhatsapp className="w-6 h-6" />
-            </a>
-            <a 
+              <FaWhatsapp className="w-5 h-5 sm:w-6 sm:h-6" />
+            </motion.a>
+            <motion.a 
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0.6 }}
               href="https://www.instagram.com/sreemeenakshidevelopers?igsh=Y3llZGVhaWZ2YThp" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white p-3 rounded-full shadow-lg transform hover:scale-110 transition-all duration-300"
+              className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white p-2.5 sm:p-3 rounded-full shadow-lg transform hover:scale-110 transition-all duration-300"
               title="Instagram"
             >
-              <FaInstagram className="w-6 h-6" />
-            </a>
-            <a 
+              <FaInstagram className="w-5 h-5 sm:w-6 sm:h-6" />
+            </motion.a>
+            <motion.a 
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0.7 }}
               href="https://facebook.com/srimeenakshidevelopers" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg transform hover:scale-110 transition-all duration-300"
+              className="bg-blue-600 hover:bg-blue-700 text-white p-2.5 sm:p-3 rounded-full shadow-lg transform hover:scale-110 transition-all duration-300"
               title="Facebook"
             >
-              <FaFacebook className="w-6 h-6" />
-            </a>
-            <a 
+              <FaFacebook className="w-5 h-5 sm:w-6 sm:h-6" />
+            </motion.a>
+            <motion.a 
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0.8 }}
               href="mailto:Sreemeenakchi2001@gmail.com" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="bg-red-500 hover:bg-red-600 text-white p-3 rounded-full shadow-lg transform hover:scale-110 transition-all duration-300"
+              className="bg-red-500 hover:bg-red-600 text-white p-2.5 sm:p-3 rounded-full shadow-lg transform hover:scale-110 transition-all duration-300"
               title="Email"
             >
-              <FaEnvelope className="w-6 h-6" />
-            </a>
+              <FaEnvelope className="w-5 h-5 sm:w-6 sm:h-6" />
+            </motion.a>
           </div>
         </div>
         
         <div className="relative z-10 h-full flex items-center justify-center text-white px-4">
           <div className="text-center max-w-7xl mx-auto">
-            <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-8xl font-bold mb-4 sm:mb-6 whitespace-normal sm:whitespace-nowrap px-2">
+            <motion.h1 
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8 }}
+              className="text-3xl sm:text-4xl md:text-6xl lg:text-8xl font-bold mb-4 sm:mb-6 px-2"
+            >
               Sree Meenakshi Developers
-            </h1>
-          <motion.h2 
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-            className="text-xl sm:text-2xl md:text-4xl font-light mb-6 sm:mb-8 text-gray-200"
-          >
-            Building Dreams, Creating Legacies Since 2001
-          </motion.h2>
-          <motion.p 
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            className="text-lg sm:text-xl md:text-2xl mb-8 px-4"
-          >
-            Premier Construction Company in Bangalore | Trusted by 1000+ Happy Families
-          </motion.p>
-          <motion.div 
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            className="flex flex-col sm:flex-row gap-4 justify-center w-full max-w-2xl mx-auto px-4"
-          >
-            <Link 
-              to="/projects"
-              className="w-full sm:w-auto bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+            </motion.h1>
+            <motion.h2 
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+              className="text-xl sm:text-2xl md:text-4xl font-light mb-6 sm:mb-8 text-gray-200"
             >
-              Explore Projects <FaArrowRight className="ml-2" />
-            </Link>
-            <Link 
-              to="/contact"
-              className="w-full sm:w-auto border-2 border-white text-white hover:bg-white hover:text-gray-900 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+              Building Dreams, Creating Legacies Since 2001
+            </motion.h2>
+            <motion.p 
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              className="text-lg sm:text-xl md:text-2xl mb-8 px-4"
             >
-              Get Quote
-            </Link>
-            <button
-              onClick={handleCatalogueDownload}
-              className="w-full sm:w-auto bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+              Premier Construction Company in Bangalore | Trusted by 1000+ Happy Families
+            </motion.p>
+            <motion.div 
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              className="flex flex-col sm:flex-row gap-4 justify-center w-full max-w-3xl mx-auto px-4"
             >
-              <FaDownload className="mr-2" /> Catalogue
-            </button>
-          </motion.div>
+              <Link 
+                to="/projects"
+                className="w-full sm:w-auto bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+              >
+                Explore Projects <FaArrowRight className="ml-2" />
+              </Link>
+              <Link 
+                to="/contact"
+                className="w-full sm:w-auto border-2 border-white text-white hover:bg-white hover:text-gray-900 px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+              >
+                Get Quote
+              </Link>
+              <button
+                onClick={handleCatalogueDownload}
+                className="w-full sm:w-auto bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white px-8 py-4 rounded-full font-semibold transition transform hover:scale-105 inline-flex items-center justify-center"
+              >
+                <FaDownload className="mr-2" /> Catalogue
+              </button>
+            </motion.div>
           </div>
         </div>
       </section>
@@ -619,7 +636,7 @@ const Home = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl font-bold mb-4">Why Choose Sree Meenakshi Developers?</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Why Choose Sree Meenakshi Developers?</h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
               Building dreams with excellence, integrity, and unmatched craftsmanship since 2001
             </p>
@@ -658,7 +675,7 @@ const Home = () => {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="text-4xl font-bold mb-6">About Sree Meenakshi Developers</h2>
+              <h2 className="text-3xl sm:text-4xl font-bold mb-6">About Sree Meenakshi Developers</h2>
               <p className="text-gray-600 mb-6 text-lg leading-relaxed">
                 Sree Meenakshi Developers takes pride in being one of the best home builders in Bangalore, known for delivering exceptional turnkey house construction solutions at competitive pricing. With a team of experienced professionals, we focus on innovation, quality, and durability.
               </p>
@@ -710,7 +727,7 @@ const Home = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl font-bold mb-4">Our Services</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Our Services</h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
               Comprehensive construction services to bring your vision to life
             </p>
@@ -756,7 +773,7 @@ const Home = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl font-bold mb-4">How We Work</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">How We Work</h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
               Our streamlined process ensures your dream project becomes a reality
             </p>
@@ -791,7 +808,7 @@ const Home = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl font-bold mb-4">What Our Clients Say</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">What Our Clients Say</h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
               Hear from our satisfied customers about their experience with BuildCraft
             </p>

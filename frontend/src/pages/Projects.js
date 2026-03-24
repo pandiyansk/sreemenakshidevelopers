@@ -3,6 +3,23 @@ import { motion } from 'framer-motion';
 import { FaFilter, FaSearch, FaBed, FaBath, FaSquare, FaMapMarkerAlt, FaCalendar, FaEye, FaHeart, FaShare, FaArrowRight } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
 
+// Local image imports
+import luxuryHomeImg from '../assets/images/luxury-home.jpg';
+import interiorDesignImg from '../assets/images/interior-design.png';
+import villaExteriorImg from '../assets/images/villa-exterior.jpg';
+import modernHouseImg from '../assets/images/modern-house.jpg';
+import luxuryInteriorImg from '../assets/images/luxury-interior.jpg';
+import livingRoomImg from '../assets/images/living-room.jpg';
+import residentialHouseImg from '../assets/images/residential-house.jpg';
+import modernRoomImg from '../assets/images/modern-room.jpg';
+import commercialBuildingImg from '../assets/images/commercial-building.png';
+import architecturalSkyscraperImg from '../assets/images/architectural-skyscraper.jpg';
+import turnkeyApartmentsImg from '../assets/images/turnkey-apartments.jpg';
+import contractConstructionImg from '../assets/images/contract-construction.png';
+import houseExteriorImg from '../assets/images/house-exterior.jpg';
+import urbanBuildingImg from '../assets/images/urban-building.png';
+import portfolioHouseImg from '../assets/images/portfolio-house.jpg';
+
 const Projects = () => {
   const [projects, setProjects] = useState([]);
   const [filteredProjects, setFilteredProjects] = useState([]);
@@ -53,12 +70,12 @@ const Projects = () => {
         bathrooms: 3,
         completionDate: 'March 2024',
         description: 'A stunning modern villa with contemporary design and premium finishes.',
-        image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+        image: luxuryHomeImg,
         gallery: [
-          'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1600210482461-65ae8ac8d8b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+          luxuryHomeImg,
+          interiorDesignImg,
+          villaExteriorImg,
+          modernHouseImg,
         ],
         featured: true
       },
@@ -74,12 +91,12 @@ const Projects = () => {
         bathrooms: 2,
         completionDate: 'February 2024',
         description: 'Elegant luxury apartment with modern amenities and spacious living areas.',
-        image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+        image: luxuryInteriorImg,
         gallery: [
-          'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+          luxuryInteriorImg,
+          livingRoomImg,
+          residentialHouseImg,
+          modernRoomImg,
         ],
         featured: true
       },
@@ -95,12 +112,12 @@ const Projects = () => {
         bathrooms: 4,
         completionDate: 'January 2024',
         description: 'Modern commercial complex with office spaces and retail outlets.',
-        image: 'https://images.unsplash.com/photo-1497366216546-0ec9adf7168a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+        image: commercialBuildingImg,
         gallery: [
-          'https://images.unsplash.com/photo-1497366216546-0ec9adf7168a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+          commercialBuildingImg,
+          architecturalSkyscraperImg,
+          turnkeyApartmentsImg,
+          contractConstructionImg,
         ]
       },
       {
@@ -115,12 +132,12 @@ const Projects = () => {
         bathrooms: 4,
         completionDate: 'December 2023',
         description: 'Spacious independent house with traditional architecture and modern comforts.',
-        image: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+        image: residentialHouseImg,
         gallery: [
-          'https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+          residentialHouseImg,
+          houseExteriorImg,
+          modernHouseImg,
+          luxuryHomeImg,
         ]
       },
       {
@@ -135,11 +152,11 @@ const Projects = () => {
         bathrooms: 3,
         completionDate: 'November 2023',
         description: 'Luxurious penthouse with panoramic city views and premium amenities.',
-        image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+        image: livingRoomImg,
         gallery: [
-          'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+          livingRoomImg,
+          luxuryInteriorImg,
+          modernRoomImg,
         ]
       },
       {
@@ -154,11 +171,11 @@ const Projects = () => {
         bathrooms: 2,
         completionDate: 'October 2023',
         description: 'Modern townhouse with efficient space utilization and contemporary design.',
-        image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+        image: houseExteriorImg,
         gallery: [
-          'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+          houseExteriorImg,
+          livingRoomImg,
+          luxuryInteriorImg,
         ]
       },
       {
@@ -173,12 +190,12 @@ const Projects = () => {
         bathrooms: 6,
         completionDate: 'September 2023',
         description: 'Modern office building with state-of-the-art facilities and infrastructure.',
-        image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+        image: architecturalSkyscraperImg,
         gallery: [
-          'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1497366216546-0ec9adf7168a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+          architecturalSkyscraperImg,
+          commercialBuildingImg,
+          contractConstructionImg,
+          turnkeyApartmentsImg,
         ]
       },
       {
@@ -193,11 +210,11 @@ const Projects = () => {
         bathrooms: 1,
         completionDate: 'August 2023',
         description: 'Compact and efficient studio apartment perfect for modern urban living.',
-        image: 'https://images.unsplash.com/photo-1502672260266-1c1c2f38e87b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+        image: urbanBuildingImg,
         gallery: [
-          'https://images.unsplash.com/photo-1502672260266-1c1c2f38e87b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-          'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+          urbanBuildingImg,
+          livingRoomImg,
+          luxuryInteriorImg,
         ]
       }
     ];
@@ -356,7 +373,7 @@ const Projects = () => {
                     <img 
                       src={project.image}
                       alt={project.title}
-                      onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1175&q=80'; }}
+                      onError={(e) => { e.target.src = portfolioHouseImg; }}
                       className="w-full h-full object-cover group-hover:scale-110 transition duration-500"
                     />
                     <div className="absolute top-4 left-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm">
@@ -503,7 +520,7 @@ const Projects = () => {
               <img
                 src={selectedProject.gallery[currentImageIndex]}
                 alt={`${selectedProject.title} - Image ${currentImageIndex + 1}`}
-                onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1175&q=80'; }}
+                onError={(e) => { e.target.src = portfolioHouseImg; }}
                 className="w-full h-auto max-h-[80vh] object-contain rounded-lg"
               />
 

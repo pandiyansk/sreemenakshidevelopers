@@ -36,15 +36,21 @@ const Navbar = () => {
     <>
       {/* Top Bar */}
       <div className="bg-gray-900 text-white py-2 px-4">
-        <div className="container mx-auto flex justify-between items-center text-sm">
+        <div className="container mx-auto flex justify-between items-center text-xs sm:text-sm">
           <div className="flex items-center space-x-4">
             <a href="tel:+919965526278" className="flex items-center space-x-2 hover:text-blue-400 transition">
               <FaPhone />
-              <span>+91 99655 26278</span>
+              <span className="hidden xs:inline">+91 99655 26278</span>
+              <span className="xs:hidden">Call</span>
             </a>
-            <a href="mailto:Sreemeenakchi2001@gmail.com" className="flex items-center space-x-2 hover:text-blue-400 transition">
+            <a href="mailto:Sreemeenakchi2001@gmail.com" className="hidden sm:flex items-center space-x-2 hover:text-blue-400 transition">
               <FaEnvelope />
               <span>Sreemeenakchi2001@gmail.com</span>
+            </a>
+          </div>
+          <div className="flex lg:hidden items-center">
+            <a href="/contact" className="bg-primary-600 text-white px-3 py-1 rounded-full text-[10px] uppercase font-bold hover:bg-primary-700 transition">
+              Get Quote
             </a>
           </div>
         </div>
@@ -66,7 +72,7 @@ const Navbar = () => {
                 alt="Sree Meenakshi Developers Logo" 
                 className="h-10 w-auto"
               />
-              <h1 className="text-2xl font-bold gradient-text">Sree Meenakshi Developers</h1>
+              <h1 className="text-lg sm:text-2xl font-bold gradient-text">Sree Meenakshi Developers</h1>
             </div>
             </motion.div>
 

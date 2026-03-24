@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { FaPaintRoller, FaCheckCircle, FaCouch, FaLightbulb, FaPalette, FaHome, FaRulerCombined, FaArrowRight, FaEye, FaCube } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
+import interiorImg from '../../assets/images/interior-design.png';
 
 const Interior = () => {
   const services = [
@@ -73,7 +74,7 @@ const Interior = () => {
       <section className="relative h-96 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1600210482461-65ae8ac8d8b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+            src={interiorImg}
             alt="Interior Design"
             className="w-full h-full object-cover"
           />
@@ -133,7 +134,7 @@ const Interior = () => {
               transition={{ duration: 0.6 }}
             >
               <img 
-                src="https://images.unsplash.com/photo-1600210482461-65ae8ac8d8b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+                src={interiorImg}
                 alt="Interior Design"
                 className="rounded-xl shadow-2xl w-full"
               />
@@ -281,7 +282,7 @@ const Interior = () => {
               transition={{ duration: 0.6 }}
             >
               <img 
-                src="https://images.unsplash.com/photo-1600210482461-65ae8ac8d8b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+                src={interiorImg}
                 alt="Interior Benefits"
                 className="rounded-xl shadow-2xl w-full"
               />

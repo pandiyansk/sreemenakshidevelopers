@@ -2,6 +2,17 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaMapMarkerAlt, FaImages, FaTimes, FaChevronLeft, FaChevronRight } from 'react-icons/fa';
 
+// Local image imports
+import portfolioHouseImg from '../assets/images/portfolio-house.jpg';
+import luxuryInteriorImg from '../assets/images/luxury-interior.jpg';
+import luxuryHomeImg from '../assets/images/luxury-home.jpg';
+import villaExteriorImg from '../assets/images/villa-exterior.jpg';
+import interiorDesignImg from '../assets/images/interior-design.png';
+import modernHouseImg from '../assets/images/modern-house.jpg';
+import poolHouseImg from '../assets/images/pool-house.jpg';
+import scenicBuildingImg from '../assets/images/scenic-building.png';
+import residentialHouseImg from '../assets/images/residential-house.jpg';
+
 const projectsData = [
   {
     id: 1,
@@ -9,11 +20,11 @@ const projectsData = [
     type: 'Modern Duplex House – North Facing',
     location: 'Hosur, Tamil Nadu',
     description: 'A modern duplex house façade design featuring clean white walls, wooden panel elements, glass balcony railings, and elegant lighting. The design focuses on a contemporary elevation suitable for a 20x50 plot.',
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1175&q=80',
+    image: portfolioHouseImg,
     gallery: [
-      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1175&q=80',
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-      'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+      portfolioHouseImg,
+      luxuryInteriorImg,
+      luxuryHomeImg,
     ]
   },
   {
@@ -22,11 +33,11 @@ const projectsData = [
     type: 'Modern Duplex House – North Facing',
     location: 'Hosur, Tamil Nadu',
     description: 'A contemporary duplex façade design with a minimalist style, balcony glass railing, wooden textures, and modern lighting. Designed specifically for a 30x40 residential plot.',
-    image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+    image: villaExteriorImg,
     gallery: [
-      'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-      'https://images.unsplash.com/photo-1600210482461-65ae8ac8d8b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+      villaExteriorImg,
+      interiorDesignImg,
+      modernHouseImg,
     ]
   },
   {
@@ -35,11 +46,11 @@ const projectsData = [
     type: 'Modern Residential Elevation',
     location: 'Hosur, Tamil Nadu',
     description: 'A stylish modern house façade featuring vertical wooden cladding, large windows, balcony spaces, and elegant exterior lighting for a premium residential look.',
-    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+    image: poolHouseImg,
     gallery: [
-      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-      'https://images.unsplash.com/photo-1448630368479-28149d9bf3de?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
-      'https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80',
+      poolHouseImg,
+      scenicBuildingImg,
+      residentialHouseImg,
     ]
   }
 ];
